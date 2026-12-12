@@ -13,6 +13,7 @@
 - Registros(structs)
 - Funções e Funções recursivas
 - Ponteiros
+- Persistência em arquivos
 - Exercicios
 
 ## Observação
